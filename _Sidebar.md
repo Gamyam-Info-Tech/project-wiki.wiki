@@ -6,8 +6,11 @@
 - [Ownership Chain](Ownership-Chain)
 - [Onboarding Guide](Onboarding-Guide)
 
+**Templates**
+- [PRD Template](PRD-Template)
+
 **Projects**
-- [Podium PRD](Podium-PRD)
+- _Add project links here_
 
 **Resources**
 - [Board Template](https://github.com/orgs/Gamyam-Info-Tech/projects/4)

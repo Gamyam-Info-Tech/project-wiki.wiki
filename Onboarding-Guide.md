@@ -74,6 +74,7 @@ gh label create "p3-low" --repo "$REPO" --color "0e8a16" --description "Low prio
 ### 6. Create PRD Wiki Page
 
 Create a new page in the [project wiki](https://github.com/Gamyam-Info-Tech/project-wiki/wiki):
+- Use the [PRD Template](PRD-Template) as your starting point
 - Name: `YourProject-PRD`
 - AI can generate the first draft: `@prd-writer "your product idea"`
 - Product reviews and edits directly

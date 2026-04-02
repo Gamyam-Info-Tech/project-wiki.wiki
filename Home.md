@@ -14,7 +14,9 @@ Central knowledge hub for all projects. Every repo references this wiki for prod
 
 | Project | PRD | Architecture | Board |
 |---------|-----|--------------|-------|
-| Podium | [PRD](Podium-PRD) | [Architecture](Podium-Architecture) | [Board](https://github.com/orgs/Gamyam-Info-Tech/projects/4) |
+| _Add your project here_ | [PRD](ProjectName-PRD) | [Architecture](ProjectName-Architecture) | [Board link] |
+
+> To add a project: create a `ProjectName-PRD` wiki page using the [PRD Template](PRD-Template), then add a row above.
 
 ## Framework
 
@@ -23,6 +25,7 @@ Central knowledge hub for all projects. Every repo references this wiki for prod
 | [AI SDLC Methodology](AI-SDLC-Methodology) | Our complete AI-driven development framework |
 | [Ownership Chain](Ownership-Chain) | Who owns what at each stage |
 | [Onboarding Guide](Onboarding-Guide) | How to onboard a new project |
+| [PRD Template](PRD-Template) | Template for creating a new PRD |
 
 ---
 
